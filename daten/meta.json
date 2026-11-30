@@ -6,8 +6,8 @@
   "lizenzUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
   "aenderungen": "Texte aus dem XML-Export in Klartext umgewandelt, nach Abschnitten gegliedert und in Suchergebnissen gekürzt. Inhalte sonst unverändert.",
   "export": "https://www.foerderdatenbank.de/FDB/WS/export",
-  "datenstand": "2026-11-28",
+  "datenstand": "2026-11-30",
   "anzahlProgramme": 2498,
   "anzahlRichtlinien": 2498,
-  "inhaltHash": "a48ffc37c491121d"
+  "inhaltHash": "019e29fafc58e601"
 }
