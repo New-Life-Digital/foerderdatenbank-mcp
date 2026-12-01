@@ -9,4 +9,4 @@ Weblink zur Förderrichtlinie
 
 KfW-Merkblatt zum Umweltinnovationsprogramm (230)
 
-Weblink zum KfW-Merkblatt
+Weblink zum KfW-Merkblatt (PDF, barrierefrei)
