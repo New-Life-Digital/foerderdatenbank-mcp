@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2052
+      "anzahl": 2055
     },
     {
       "wert": "Darlehen",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 710
+      "anzahl": 713
     },
     {
       "wert": "Sachsen",
@@ -106,7 +106,7 @@
     },
     {
       "wert": "Bund",
-      "anzahl": 663
+      "anzahl": 666
     },
     {
       "wert": "EU",
@@ -116,7 +116,7 @@
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1524
+      "anzahl": 1526
     },
     {
       "wert": "Verband/Vereinigung",
@@ -132,11 +132,11 @@
     },
     {
       "wert": "Forschungseinrichtung",
-      "anzahl": 509
+      "anzahl": 511
     },
     {
       "wert": "Hochschule",
-      "anzahl": 501
+      "anzahl": 503
     },
     {
       "wert": "Privatperson",
@@ -144,7 +144,7 @@
     },
     {
       "wert": "Bildungseinrichtung",
-      "anzahl": 317
+      "anzahl": 318
     },
     {
       "wert": "Existenzgründer/in",
@@ -166,7 +166,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
-      "anzahl": 364
+      "anzahl": 367
     },
     {
       "wert": "Aus- & Weiterbildung",
@@ -174,7 +174,7 @@
     },
     {
       "wert": "Umwelt- & Naturschutz",
-      "anzahl": 301
+      "anzahl": 302
     },
     {
       "wert": "Landwirtschaft & Ländliche Entwicklung",
@@ -248,19 +248,19 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1406
+      "anzahl": 1408
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1386
+      "anzahl": 1387
     },
     {
       "wert": "Mittleres Unternehmen",
-      "anzahl": 1367
+      "anzahl": 1369
     },
     {
       "wert": "Großes Unternehmen",
-      "anzahl": 991
+      "anzahl": 993
     }
   ],
   "branchen": [
@@ -270,7 +270,7 @@
     },
     {
       "wert": "Produzierendes Gewerbe",
-      "anzahl": 774
+      "anzahl": 775
     },
     {
       "wert": "Kultur- & Kreativwirtschaft",
@@ -300,7 +300,7 @@
   "unterbereiche": [
     {
       "wert": "Betriebliche Investitionen",
-      "anzahl": 339
+      "anzahl": 340
     },
     {
       "wert": "Betriebsmittel",
@@ -320,7 +320,7 @@
     },
     {
       "wert": "Forschung & Innovation",
-      "anzahl": 145
+      "anzahl": 146
     },
     {
       "wert": "Verkehr",
@@ -328,7 +328,7 @@
     },
     {
       "wert": "Betriebliche/private Investitionen",
-      "anzahl": 136
+      "anzahl": 137
     },
     {
       "wert": "Energie & Umwelt",
@@ -340,7 +340,7 @@
     },
     {
       "wert": "Information & Kommunikation",
-      "anzahl": 118
+      "anzahl": 119
     },
     {
       "wert": "Naturschutz & Landschaftspflege",
@@ -356,7 +356,7 @@
     },
     {
       "wert": "Energieeffizienz & Erneuerbare Energien",
-      "anzahl": 96
+      "anzahl": 97
     },
     {
       "wert": "Ländliche Entwicklung",
@@ -391,15 +391,15 @@
       "anzahl": 75
     },
     {
+      "wert": "Umwelt- & Naturschutz",
+      "anzahl": 71
+    },
+    {
       "wert": "Kooperationen & Netzwerke",
       "anzahl": 70
     },
     {
       "wert": "Städtebau & Stadterneuerung",
-      "anzahl": 70
-    },
-    {
-      "wert": "Umwelt- & Naturschutz",
       "anzahl": 70
     },
     {
