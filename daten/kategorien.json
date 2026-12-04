@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2055
+      "anzahl": 2054
     },
     {
       "wert": "Darlehen",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 713
+      "anzahl": 712
     },
     {
       "wert": "Sachsen",
@@ -106,7 +106,7 @@
     },
     {
       "wert": "Bund",
-      "anzahl": 666
+      "anzahl": 665
     },
     {
       "wert": "EU",
@@ -116,31 +116,31 @@
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1526
+      "anzahl": 1525
     },
     {
       "wert": "Verband/Vereinigung",
-      "anzahl": 1177
+      "anzahl": 1176
     },
     {
       "wert": "Öffentliche Einrichtung",
-      "anzahl": 897
+      "anzahl": 896
     },
     {
       "wert": "Kommune",
-      "anzahl": 828
+      "anzahl": 827
     },
     {
       "wert": "Forschungseinrichtung",
-      "anzahl": 511
+      "anzahl": 510
     },
     {
       "wert": "Hochschule",
-      "anzahl": 503
+      "anzahl": 502
     },
     {
       "wert": "Privatperson",
-      "anzahl": 406
+      "anzahl": 405
     },
     {
       "wert": "Bildungseinrichtung",
@@ -210,7 +210,7 @@
     },
     {
       "wert": "Regionalförderung",
-      "anzahl": 167
+      "anzahl": 166
     },
     {
       "wert": "Arbeit",
