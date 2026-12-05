@@ -15,4 +15,4 @@ Das Antragsverfahren ist zweistufig angelegt. In der 1. Verfahrensstufe können 
 
 Die Vorlagefrist gilt nicht als Ausschlussfrist, Projektskizzen, die nach dem oben angegebenen Zeitpunkt eingehen, können aber möglicherweise erst zum nächsten Stichtag berücksichtigt werden.
 
-Weblink zur Förderrichtlinie (externer Link)
+Weblink zur Förderrichtlinie
