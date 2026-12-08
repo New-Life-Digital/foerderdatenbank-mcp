@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2054
+      "anzahl": 2055
     },
     {
       "wert": "Darlehen",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 712
+      "anzahl": 713
     },
     {
       "wert": "Sachsen",
@@ -106,7 +106,7 @@
     },
     {
       "wert": "Bund",
-      "anzahl": 665
+      "anzahl": 666
     },
     {
       "wert": "EU",
@@ -116,11 +116,11 @@
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1525
+      "anzahl": 1526
     },
     {
       "wert": "Verband/Vereinigung",
-      "anzahl": 1176
+      "anzahl": 1177
     },
     {
       "wert": "Öffentliche Einrichtung",
@@ -132,11 +132,11 @@
     },
     {
       "wert": "Forschungseinrichtung",
-      "anzahl": 510
+      "anzahl": 511
     },
     {
       "wert": "Hochschule",
-      "anzahl": 502
+      "anzahl": 503
     },
     {
       "wert": "Privatperson",
@@ -166,7 +166,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
-      "anzahl": 367
+      "anzahl": 368
     },
     {
       "wert": "Aus- & Weiterbildung",
@@ -248,11 +248,11 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1408
+      "anzahl": 1409
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1387
+      "anzahl": 1388
     },
     {
       "wert": "Mittleres Unternehmen",
@@ -260,7 +260,7 @@
     },
     {
       "wert": "Großes Unternehmen",
-      "anzahl": 993
+      "anzahl": 994
     }
   ],
   "branchen": [
@@ -340,7 +340,7 @@
     },
     {
       "wert": "Information & Kommunikation",
-      "anzahl": 119
+      "anzahl": 120
     },
     {
       "wert": "Naturschutz & Landschaftspflege",
