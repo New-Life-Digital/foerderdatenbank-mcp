@@ -10,7 +10,7 @@
     },
     {
       "wert": "Bürgschaft",
-      "anzahl": 89
+      "anzahl": 90
     },
     {
       "wert": "Beteiligung",
@@ -64,7 +64,7 @@
     },
     {
       "wert": "Thüringen",
-      "anzahl": 108
+      "anzahl": 109
     },
     {
       "wert": "Hamburg",
@@ -102,7 +102,7 @@
   "foerdergeber": [
     {
       "wert": "Land",
-      "anzahl": 1741
+      "anzahl": 1742
     },
     {
       "wert": "Bund",
@@ -116,7 +116,7 @@
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1526
+      "anzahl": 1527
     },
     {
       "wert": "Verband/Vereinigung",
@@ -148,7 +148,7 @@
     },
     {
       "wert": "Existenzgründer/in",
-      "anzahl": 278
+      "anzahl": 279
     }
   ],
   "foerderbereich": [
@@ -162,7 +162,7 @@
     },
     {
       "wert": "Unternehmensfinanzierung",
-      "anzahl": 409
+      "anzahl": 410
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
@@ -182,7 +182,7 @@
     },
     {
       "wert": "Existenzgründung & -festigung",
-      "anzahl": 246
+      "anzahl": 247
     },
     {
       "wert": "Energieeffizienz & Erneuerbare Energien",
@@ -248,49 +248,49 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1409
+      "anzahl": 1410
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1388
+      "anzahl": 1389
     },
     {
       "wert": "Mittleres Unternehmen",
-      "anzahl": 1369
+      "anzahl": 1370
     },
     {
       "wert": "Großes Unternehmen",
-      "anzahl": 994
+      "anzahl": 995
     }
   ],
   "branchen": [
     {
       "wert": "Dienstleistungen",
-      "anzahl": 965
+      "anzahl": 966
     },
     {
       "wert": "Produzierendes Gewerbe",
-      "anzahl": 775
+      "anzahl": 776
     },
     {
       "wert": "Kultur- & Kreativwirtschaft",
-      "anzahl": 622
+      "anzahl": 623
     },
     {
       "wert": "Handwerk",
-      "anzahl": 590
+      "anzahl": 591
     },
     {
       "wert": "Handel",
-      "anzahl": 572
+      "anzahl": 573
     },
     {
       "wert": "Gastgewerbe/Tourismus",
-      "anzahl": 543
+      "anzahl": 544
     },
     {
       "wert": "Freie Berufe",
-      "anzahl": 476
+      "anzahl": 477
     },
     {
       "wert": "Land-, Forst- & Fischwirtschaft",
@@ -300,11 +300,11 @@
   "unterbereiche": [
     {
       "wert": "Betriebliche Investitionen",
-      "anzahl": 340
+      "anzahl": 341
     },
     {
       "wert": "Betriebsmittel",
-      "anzahl": 181
+      "anzahl": 182
     },
     {
       "wert": "Öffentliche Infrastruktur",
@@ -312,11 +312,11 @@
     },
     {
       "wert": "Gründungsinvestitionen",
-      "anzahl": 172
+      "anzahl": 173
     },
     {
       "wert": "Festigungsinvestitionen",
-      "anzahl": 161
+      "anzahl": 162
     },
     {
       "wert": "Forschung & Innovation",
