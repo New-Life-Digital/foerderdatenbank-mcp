@@ -1,5 +1,6 @@
 Förderrichtlinie „Digitale Testfelder in Häfen“
 vom: 05.11.2020
+zuletzt geändert am: 10.12.2025
 Bundesministerium für Verkehr
 
 Weblink zur konsolidierten Fassung der Förderrichtlinie (PDF, nicht barrierefrei)
