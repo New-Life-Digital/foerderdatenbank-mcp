@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2055
+      "anzahl": 2056
     },
     {
       "wert": "Darlehen",
@@ -14,7 +14,7 @@
     },
     {
       "wert": "Beteiligung",
-      "anzahl": 83
+      "anzahl": 84
     },
     {
       "wert": "Garantie",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 713
+      "anzahl": 714
     },
     {
       "wert": "Sachsen",
@@ -110,13 +110,13 @@
     },
     {
       "wert": "EU",
-      "anzahl": 56
+      "anzahl": 57
     }
   ],
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1527
+      "anzahl": 1528
     },
     {
       "wert": "Verband/Vereinigung",
@@ -166,7 +166,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
-      "anzahl": 368
+      "anzahl": 369
     },
     {
       "wert": "Aus- & Weiterbildung",
@@ -198,7 +198,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenoffen)",
-      "anzahl": 199
+      "anzahl": 200
     },
     {
       "wert": "Digitalisierung",
@@ -248,15 +248,15 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1410
+      "anzahl": 1411
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1389
+      "anzahl": 1390
     },
     {
       "wert": "Mittleres Unternehmen",
-      "anzahl": 1370
+      "anzahl": 1371
     },
     {
       "wert": "Großes Unternehmen",
@@ -368,7 +368,7 @@
     },
     {
       "wert": "Forschung & Entwicklung",
-      "anzahl": 83
+      "anzahl": 84
     },
     {
       "wert": "Aus- & Weiterbildung",
