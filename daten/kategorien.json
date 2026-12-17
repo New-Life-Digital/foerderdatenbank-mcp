@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2056
+      "anzahl": 2063
     },
     {
       "wert": "Darlehen",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 714
+      "anzahl": 721
     },
     {
       "wert": "Sachsen",
@@ -106,7 +106,7 @@
     },
     {
       "wert": "Bund",
-      "anzahl": 666
+      "anzahl": 673
     },
     {
       "wert": "EU",
@@ -116,7 +116,7 @@
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1528
+      "anzahl": 1534
     },
     {
       "wert": "Verband/Vereinigung",
@@ -132,11 +132,11 @@
     },
     {
       "wert": "Forschungseinrichtung",
-      "anzahl": 511
+      "anzahl": 518
     },
     {
       "wert": "Hochschule",
-      "anzahl": 503
+      "anzahl": 510
     },
     {
       "wert": "Privatperson",
@@ -148,7 +148,7 @@
     },
     {
       "wert": "Existenzgründer/in",
-      "anzahl": 279
+      "anzahl": 280
     }
   ],
   "foerderbereich": [
@@ -158,7 +158,7 @@
     },
     {
       "wert": "Gesundheit & Soziales",
-      "anzahl": 415
+      "anzahl": 418
     },
     {
       "wert": "Unternehmensfinanzierung",
@@ -166,7 +166,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
-      "anzahl": 369
+      "anzahl": 376
     },
     {
       "wert": "Aus- & Weiterbildung",
@@ -178,11 +178,11 @@
     },
     {
       "wert": "Landwirtschaft & Ländliche Entwicklung",
-      "anzahl": 270
+      "anzahl": 272
     },
     {
       "wert": "Existenzgründung & -festigung",
-      "anzahl": 247
+      "anzahl": 248
     },
     {
       "wert": "Energieeffizienz & Erneuerbare Energien",
@@ -248,19 +248,19 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1411
+      "anzahl": 1417
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1390
+      "anzahl": 1396
     },
     {
       "wert": "Mittleres Unternehmen",
-      "anzahl": 1371
+      "anzahl": 1377
     },
     {
       "wert": "Großes Unternehmen",
-      "anzahl": 995
+      "anzahl": 1001
     }
   ],
   "branchen": [
@@ -439,6 +439,10 @@
       "anzahl": 60
     },
     {
+      "wert": "Biowissenschaften",
+      "anzahl": 58
+    },
+    {
       "wert": "Soziale Wohnraumförderung",
       "anzahl": 57
     },
@@ -457,10 +461,6 @@
     {
       "wert": "Senioren & Pflege",
       "anzahl": 53
-    },
-    {
-      "wert": "Biowissenschaften",
-      "anzahl": 51
     },
     {
       "wert": "Berufsvorbereitung",
@@ -503,12 +503,12 @@
       "anzahl": 43
     },
     {
-      "wert": "Mobilität & Verkehr",
+      "wert": "Land-, Forst- & Fischwirtschaft",
       "anzahl": 41
     },
     {
-      "wert": "Land-, Forst- & Fischwirtschaft",
-      "anzahl": 39
+      "wert": "Mobilität & Verkehr",
+      "anzahl": 41
     },
     {
       "wert": "Weiterbildung Unternehmer & Selbststaendige",
