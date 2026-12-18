@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2063
+      "anzahl": 2067
     },
     {
       "wert": "Darlehen",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 721
+      "anzahl": 724
     },
     {
       "wert": "Sachsen",
@@ -36,7 +36,7 @@
     },
     {
       "wert": "Nordrhein-Westfalen",
-      "anzahl": 164
+      "anzahl": 165
     },
     {
       "wert": "Schleswig-Holstein",
@@ -76,7 +76,7 @@
     },
     {
       "wert": "Rheinland-Pfalz",
-      "anzahl": 90
+      "anzahl": 91
     },
     {
       "wert": "Mecklenburg-Vorpommern",
@@ -106,37 +106,37 @@
     },
     {
       "wert": "Bund",
-      "anzahl": 673
+      "anzahl": 676
     },
     {
       "wert": "EU",
-      "anzahl": 57
+      "anzahl": 58
     }
   ],
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1534
+      "anzahl": 1538
     },
     {
       "wert": "Verband/Vereinigung",
-      "anzahl": 1177
+      "anzahl": 1178
     },
     {
       "wert": "Öffentliche Einrichtung",
-      "anzahl": 896
+      "anzahl": 897
     },
     {
       "wert": "Kommune",
-      "anzahl": 827
+      "anzahl": 828
     },
     {
       "wert": "Forschungseinrichtung",
-      "anzahl": 518
+      "anzahl": 522
     },
     {
       "wert": "Hochschule",
-      "anzahl": 510
+      "anzahl": 514
     },
     {
       "wert": "Privatperson",
@@ -144,7 +144,7 @@
     },
     {
       "wert": "Bildungseinrichtung",
-      "anzahl": 318
+      "anzahl": 319
     },
     {
       "wert": "Existenzgründer/in",
@@ -154,7 +154,7 @@
   "foerderbereich": [
     {
       "wert": "Infrastruktur",
-      "anzahl": 486
+      "anzahl": 487
     },
     {
       "wert": "Gesundheit & Soziales",
@@ -166,7 +166,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
-      "anzahl": 376
+      "anzahl": 380
     },
     {
       "wert": "Aus- & Weiterbildung",
@@ -174,11 +174,11 @@
     },
     {
       "wert": "Umwelt- & Naturschutz",
-      "anzahl": 302
+      "anzahl": 303
     },
     {
       "wert": "Landwirtschaft & Ländliche Entwicklung",
-      "anzahl": 272
+      "anzahl": 273
     },
     {
       "wert": "Existenzgründung & -festigung",
@@ -198,7 +198,7 @@
     },
     {
       "wert": "Forschung & Innovation (themenoffen)",
-      "anzahl": 200
+      "anzahl": 201
     },
     {
       "wert": "Digitalisierung",
@@ -248,19 +248,19 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1417
+      "anzahl": 1421
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1396
+      "anzahl": 1400
     },
     {
       "wert": "Mittleres Unternehmen",
-      "anzahl": 1377
+      "anzahl": 1381
     },
     {
       "wert": "Großes Unternehmen",
-      "anzahl": 1001
+      "anzahl": 1005
     }
   ],
   "branchen": [
@@ -286,7 +286,7 @@
     },
     {
       "wert": "Gastgewerbe/Tourismus",
-      "anzahl": 544
+      "anzahl": 545
     },
     {
       "wert": "Freie Berufe",
@@ -294,7 +294,7 @@
     },
     {
       "wert": "Land-, Forst- & Fischwirtschaft",
-      "anzahl": 365
+      "anzahl": 366
     }
   ],
   "unterbereiche": [
@@ -344,7 +344,7 @@
     },
     {
       "wert": "Naturschutz & Landschaftspflege",
-      "anzahl": 113
+      "anzahl": 114
     },
     {
       "wert": "Beratung & Schulung",
@@ -360,7 +360,7 @@
     },
     {
       "wert": "Ländliche Entwicklung",
-      "anzahl": 93
+      "anzahl": 94
     },
     {
       "wert": "Modernisierung & Sanierung",
@@ -435,12 +435,12 @@
       "anzahl": 62
     },
     {
-      "wert": "Bürgerschaftliches Engagement",
-      "anzahl": 60
+      "wert": "Biowissenschaften",
+      "anzahl": 61
     },
     {
-      "wert": "Biowissenschaften",
-      "anzahl": 58
+      "wert": "Bürgerschaftliches Engagement",
+      "anzahl": 60
     },
     {
       "wert": "Soziale Wohnraumförderung",
@@ -504,7 +504,7 @@
     },
     {
       "wert": "Land-, Forst- & Fischwirtschaft",
-      "anzahl": 41
+      "anzahl": 42
     },
     {
       "wert": "Mobilität & Verkehr",
