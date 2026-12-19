@@ -17,6 +17,11 @@ vom: 25.03.2025
 Bundesministerium für Bildung und Forschung
 BAnz AT 02.04.2025 B4
 
-In der ersten Verfahrensstufe können beim beauftragten Projektträger des BMBF jederzeit zu den Stichtagen 15. April und 15. Oktober zunächst Projektskizzen in elektronischer Form und in deutscher Sprache über das Online-Skizzentool „easy-Online“ (siehe weiterführende Links) eingereicht werden.
-
 Weblink zur 2. Änderung
+
+Dritte Änderung der Richtlinie zur Förderung von Projekten zum Thema KMU-innovativ: Biomedizin
+vom: 15.09.2026
+Bundesministerium für Forschung, Technologie und Raumfahrt
+BAnz AT 24.09.2026 B3
+
+Weblink zur 3. Änderung

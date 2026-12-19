@@ -2,7 +2,7 @@
   "foerderart": [
     {
       "wert": "Zuschuss",
-      "anzahl": 2067
+      "anzahl": 2074
     },
     {
       "wert": "Darlehen",
@@ -14,7 +14,7 @@
     },
     {
       "wert": "Beteiligung",
-      "anzahl": 84
+      "anzahl": 86
     },
     {
       "wert": "Garantie",
@@ -28,7 +28,7 @@
   "foerdergebiet": [
     {
       "wert": "bundesweit",
-      "anzahl": 724
+      "anzahl": 733
     },
     {
       "wert": "Sachsen",
@@ -106,37 +106,37 @@
     },
     {
       "wert": "Bund",
-      "anzahl": 676
+      "anzahl": 683
     },
     {
       "wert": "EU",
-      "anzahl": 58
+      "anzahl": 60
     }
   ],
   "foerderberechtigte": [
     {
       "wert": "Unternehmen",
-      "anzahl": 1538
+      "anzahl": 1546
     },
     {
       "wert": "Verband/Vereinigung",
-      "anzahl": 1178
+      "anzahl": 1184
     },
     {
       "wert": "Öffentliche Einrichtung",
-      "anzahl": 897
+      "anzahl": 903
     },
     {
       "wert": "Kommune",
-      "anzahl": 828
+      "anzahl": 831
     },
     {
       "wert": "Forschungseinrichtung",
-      "anzahl": 522
+      "anzahl": 528
     },
     {
       "wert": "Hochschule",
-      "anzahl": 514
+      "anzahl": 521
     },
     {
       "wert": "Privatperson",
@@ -144,7 +144,7 @@
     },
     {
       "wert": "Bildungseinrichtung",
-      "anzahl": 319
+      "anzahl": 322
     },
     {
       "wert": "Existenzgründer/in",
@@ -158,27 +158,27 @@
     },
     {
       "wert": "Gesundheit & Soziales",
-      "anzahl": 418
+      "anzahl": 421
     },
     {
       "wert": "Unternehmensfinanzierung",
-      "anzahl": 410
+      "anzahl": 412
     },
     {
       "wert": "Forschung & Innovation (themenspezifisch)",
-      "anzahl": 380
+      "anzahl": 385
     },
     {
       "wert": "Aus- & Weiterbildung",
-      "anzahl": 319
+      "anzahl": 320
     },
     {
       "wert": "Umwelt- & Naturschutz",
-      "anzahl": 303
+      "anzahl": 307
     },
     {
       "wert": "Landwirtschaft & Ländliche Entwicklung",
-      "anzahl": 273
+      "anzahl": 274
     },
     {
       "wert": "Existenzgründung & -festigung",
@@ -186,7 +186,7 @@
     },
     {
       "wert": "Energieeffizienz & Erneuerbare Energien",
-      "anzahl": 241
+      "anzahl": 243
     },
     {
       "wert": "Mobilität",
@@ -194,7 +194,7 @@
     },
     {
       "wert": "Kultur, Medien & Sport",
-      "anzahl": 207
+      "anzahl": 208
     },
     {
       "wert": "Forschung & Innovation (themenoffen)",
@@ -202,7 +202,7 @@
     },
     {
       "wert": "Digitalisierung",
-      "anzahl": 178
+      "anzahl": 179
     },
     {
       "wert": "Wohnungsbau & -modernisierung",
@@ -210,7 +210,7 @@
     },
     {
       "wert": "Regionalförderung",
-      "anzahl": 166
+      "anzahl": 167
     },
     {
       "wert": "Arbeit",
@@ -248,53 +248,53 @@
   "unternehmensgroesse": [
     {
       "wert": "Kleines Unternehmen",
-      "anzahl": 1421
+      "anzahl": 1426
     },
     {
       "wert": "Kleinstunternehmen",
-      "anzahl": 1400
+      "anzahl": 1405
     },
     {
       "wert": "Mittleres Unternehmen",
-      "anzahl": 1381
+      "anzahl": 1386
     },
     {
       "wert": "Großes Unternehmen",
-      "anzahl": 1005
+      "anzahl": 1010
     }
   ],
   "branchen": [
     {
       "wert": "Dienstleistungen",
-      "anzahl": 966
+      "anzahl": 968
     },
     {
       "wert": "Produzierendes Gewerbe",
-      "anzahl": 776
+      "anzahl": 778
     },
     {
       "wert": "Kultur- & Kreativwirtschaft",
-      "anzahl": 623
+      "anzahl": 625
     },
     {
       "wert": "Handwerk",
-      "anzahl": 591
+      "anzahl": 593
     },
     {
       "wert": "Handel",
-      "anzahl": 573
+      "anzahl": 575
     },
     {
       "wert": "Gastgewerbe/Tourismus",
-      "anzahl": 545
+      "anzahl": 547
     },
     {
       "wert": "Freie Berufe",
-      "anzahl": 477
+      "anzahl": 479
     },
     {
       "wert": "Land-, Forst- & Fischwirtschaft",
-      "anzahl": 366
+      "anzahl": 368
     }
   ],
   "unterbereiche": [
@@ -308,7 +308,7 @@
     },
     {
       "wert": "Öffentliche Infrastruktur",
-      "anzahl": 174
+      "anzahl": 176
     },
     {
       "wert": "Gründungsinvestitionen",
@@ -328,7 +328,7 @@
     },
     {
       "wert": "Betriebliche/private Investitionen",
-      "anzahl": 137
+      "anzahl": 139
     },
     {
       "wert": "Energie & Umwelt",
@@ -348,7 +348,7 @@
     },
     {
       "wert": "Beratung & Schulung",
-      "anzahl": 110
+      "anzahl": 112
     },
     {
       "wert": "Gesundheit & Soziales",
@@ -423,20 +423,20 @@
       "anzahl": 64
     },
     {
+      "wert": "Gesundheit & Medizin",
+      "anzahl": 64
+    },
+    {
       "wert": "Arbeit, Aus- & Weiterbildung",
       "anzahl": 63
     },
     {
-      "wert": "Gesundheit & Medizin",
-      "anzahl": 63
+      "wert": "Biowissenschaften",
+      "anzahl": 62
     },
     {
       "wert": "Einzelbetriebliche Förderung",
       "anzahl": 62
-    },
-    {
-      "wert": "Biowissenschaften",
-      "anzahl": 61
     },
     {
       "wert": "Bürgerschaftliches Engagement",
@@ -483,12 +483,12 @@
       "anzahl": 47
     },
     {
-      "wert": "Gründung von Technologieunternehmen",
+      "wert": "Besondere Formen der Landbewirtschaftung",
       "anzahl": 46
     },
     {
-      "wert": "Besondere Formen der Landbewirtschaftung",
-      "anzahl": 45
+      "wert": "Gründung von Technologieunternehmen",
+      "anzahl": 46
     },
     {
       "wert": "Film & Fernsehen",

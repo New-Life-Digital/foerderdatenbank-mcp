@@ -6,7 +6,7 @@ Europäische Parlament und Europäischer Rat
 
 Weblink zur konsolidierten Fassung
 
-EIC Accelerator Arbeitsprogramm 2027
+EIC Arbeitsprogramm 2027
 vom: 05.11.2026
 
 Weblink zum Arbeitsprogramm (PDF, nicht barrierefrei)

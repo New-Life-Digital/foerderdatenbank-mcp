@@ -1,4 +1,1 @@
-Mikromezzaninfonds Deutschland Produktinformation
-Stand: März 2025
-
-Weblink zu der Produktinformation (PDF, nicht barrierefrei)
+Informationen der Mittelständischen Beteiligungsgesellschaft, Stand: Dezember 2026
